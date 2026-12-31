@@ -136,17 +136,7 @@
       "type": "disk",
       "key": " Disk",
       "keyColor": "yellow"
-    },
-    {
-      "type": "localip",
-      "key": "󰩟 IP",
-      "keyColor": "red"
-    },
-    {
-      "type": "locale",
-      "key": " Locale",
-      "keyColor": "red"
-    },
+    }, 
     "break",
     {
       "type": "colors",
